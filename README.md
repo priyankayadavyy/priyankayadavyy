@@ -4,7 +4,7 @@
 #  Priyanka Singh Yadav 
 ### React Developer & AI Engineer
 
-**Building Modern Web Experiences | React.js | Next.js | AI & Full Stack Development**
+**Building Modern Web Experiences | Frontend Engineer (React.js | TypeScript | Tailwind CSS | Next.js) | AI & Full Stack Development**
 
 I am a Web Developer focused on building modern, responsive, and high-performance web applications. I specialize in frontend development using React.js, Next.js, JavaScript, and TypeScript, with practical experience in backend development, REST API integration, and database management. I enjoy solving real-world problems, creating scalable user experiences, and continuously exploring new technologies.
 
