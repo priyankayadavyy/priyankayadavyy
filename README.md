@@ -2,7 +2,7 @@
 <div align="center">
 
 #  Priyanka Singh Yadav 
-### Web Developer & AI Engineer
+### React Developer & AI Engineer
 
 **Building Modern Web Experiences | React.js | Next.js | AI & Full Stack Development**
 
