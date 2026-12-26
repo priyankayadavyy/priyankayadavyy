@@ -158,7 +158,7 @@ A modern admin dashboard designed to simplify application management through an 
 <tr>
 <td align="center" width="25%">
 <h3>🎨 Frontend</h3>
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,Redux" />
 </td>
 <td align="center" width="25%">
 <h3>⚙️ Backend</h3>
