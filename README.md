@@ -6,7 +6,7 @@
 
 **Building Modern Web Experiences | Frontend Engineer (React.js | TypeScript | Tailwind CSS | Next.js) | AI & Full Stack Development**
 
-I am a Web Developer focused on building modern, responsive, and high-performance web applications. I specialize in frontend development using React.js, Next.js, JavaScript, and TypeScript, with practical experience in backend development, REST API integration, and database management. I enjoy solving real-world problems, creating scalable user experiences, and continuously exploring new technologies.
+I am a Web Developer focused on building modern, responsive, and high-performance web applications. I specialize in frontend development using React.js, Next.js, JavaScript, and TypeScript, with practical experience in backend development, REST API integration, and database management. I enjoy solving real-world problems, creating scalable user experiences, and continuously exploring new technologies. Frontend-focused developer with 2+ years of hands-on experience (internships and full-time roles) building responsive, production web applications in React.js, TypeScript and Tailwind CSS. B.Tech Gold Medalist (CGPA 8.2). Experienced in reusable component architecture, REST API integration, Redux state management, and fixing performance and cross-browser issues. Currently shipping full-stack features at Zoopup across a React/Next.js frontend and Node.js backend.
 
 <p>
 <a href="https://priyanka-3-d-portfolio.vercel.app/">
